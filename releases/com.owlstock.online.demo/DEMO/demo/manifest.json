@@ -1,0 +1,10 @@
+{
+  "appId": "com.owlstock.online.demo",
+  "environment": "DEMO",
+  "channel": "demo",
+  "schemaVersion": 1,
+  "revision": 1,
+  "releaseId": "demo-1.0.0-14f60a5e158c",
+  "historyPath": "history/demo-1.0.0-14f60a5e158c/manifest.json",
+  "sha256": "4f7301f4fabd1381c0f68b7a7a2ec96467f3562adec48c6170c3a3df9e8d10d8"
+}
